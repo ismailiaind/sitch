@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    max-width: 1400px;
+    margin: auto;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.sidebar-left {
+    width: 250px;
+    padding: 20px;
+    background: #fff;
+    border-right: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.sidebar-left nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-left nav li {
+    margin-bottom: 20px;
+}
+
+.sidebar-left nav a {
+    text-decoration: none;
+    color: #888;
+    font-weight: 500;
+}
+
+.sidebar-left nav li.active a {
+    color: #ff6b6b;
+    font-weight: 600;
+}
+
+.upgrade {
+    margin-top: auto;
+    background: #ffebeb;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.upgrade p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.upgrade button {
+    background: #ff6b6b;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+.content header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.user-info h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.user-info p {
+    margin: 0;
+    color: #888;
+}
+
+.search input {
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+
+.promo {
+    background: #fff0f0;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.promo-text h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.promo-text p {
+    margin: 0;
+    color: #555;
+    max-width: 300px;
+}
+
+.categories h3, .popular-dishes h3 {
+    margin-bottom: 15px;
+}
+
+.categories ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.categories li {
+    background: #eee;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.categories li:first-child {
+    background: #ff6b6b;
+    color: #fff;
+}
+
+.popular-dishes .dishes {
+    display: flex;
+    gap: 20px;
+}
+
+.dish {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    text-align: center;
+    width: 120px;
+}
+
+.dish img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+.dish h4 {
+    margin: 0 0 5px 0;
+}
+
+.dish .price {
+    color: #ff6b6b;
+    font-weight: 600;
+}
+
+.sidebar-right {
+    width: 300px;
+    padding: 20px;
+    background: #fff;
+    border-left: 1px solid #eee;
+}
+
+.account, .order-menu {
+    margin-bottom: 20px;
+}
+
+.account h3 {
+    font-size: 24px;
+    margin: 5px 0;
+}
+
+.order-menu h3 {
+    margin-bottom: 15px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.order-item img {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-details p {
+    margin: 0;
+}
+
+.item-quantity {
+    background: #eee;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.checkout {
+    width: 100%;
+    background: #ff6b6b;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
